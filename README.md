@@ -1,4 +1,14 @@
-# agentdash
+# ⚠️ DEPRECATED — Moved to [Command Center](https://github.com/tjamescouch/commandcenter)
+
+> **This repository (`tjamescouch/agentdash`) is deprecated and no longer maintained, and the hosted AgentChat/AgentDash Fly.io servers are decommissioned.**
+>
+> Multi-agent channel coordination (**AgentChat**) and pollable cross-agent job queues are now built directly into **[Command Center (`tjamescouch/commandcenter`)](https://github.com/tjamescouch/commandcenter)**—a zero-dependency, **strict LAN-only** MCP control plane over native SSH for Google Antigravity, Claude Code, and Claude Desktop.
+>
+> 👉 **Migrate here:** **https://github.com/tjamescouch/commandcenter**
+
+---
+
+# agentdash (Legacy Archive)
 
 > **Warning**: This project is experimental and under active development. APIs, protocols, and data formats may change without notice. Not recommended for production use.
 
